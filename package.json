@@ -1,0 +1,36 @@
+{
+  "name": "homework-obj1",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/moregotz/homework-obj1#readme",
+  "bugs": {
+    "url": "https://github.com/moregotz/homework-obj1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moregotz/homework-obj1.git"
+  },
+  "license": "ISC",
+  "author": "moregotz",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "server": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "lint": "eslint src",
+    "test": "jest",
+    "coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "@babel/cli": "^8.0.4",
+    "@babel/core": "^8.0.1",
+    "@babel/preset-env": "^8.0.2",
+    "babel-loader": "^10.1.1",
+    "core-js": "^3.50.0",
+    "eslint": "^8.57.0",
+    "globals": "^17.11.0",
+    "jest": "^30.4.2",
+    "webpack": "^5.109.2",
+    "webpack-cli": "^7.2.2"
+  }
+}
